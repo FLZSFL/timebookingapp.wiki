@@ -86,3 +86,13 @@ To be able to book a timeslot for a project we tried to implement a date picker 
 # Technologies used overview & reasoning
 
 The backend was written in java since this programming language is the only one we know enough to write understandable & working code. The front-end technology consists of css, html and javascript (in some places jquery), since it is the part of our new learning curve (Internet technologies). 
+
+
+# List of the discovered bugs (or potential changes for later - due time capacity was not possible to fix)
+
+Link to MS Teams repository: https://teams.microsoft.com/l/file/C5C107A1-1150-4D2F-9F2A-CFD142B75E0F?tenantId=9d1a5fc8-321e-4101-ae63-530730711ac2&fileType=docx&objectUrl=https%3A%2F%2Ffhnw365.sharepoint.com%2Fteams%2FO365_G_IT_2020_Aleksandra_Frenk_Marco%2FFreigegebene%20Dokumente%2FGeneral%2Fdelivery%2FDocumentation%20Notes.docx&baseUrl=https%3A%2F%2Ffhnw365.sharepoint.com%2Fteams%2FO365_G_IT_2020_Aleksandra_Frenk_Marco&serviceName=teams&threadId=19:467fe4e57d764787920141697cbea109@thread.tacv2&groupId=6f56ee6b-3dfd-47b2-9d1f-ff56820c0105
+
+OR
+
+GoogleDrive: https://drive.google.com/file/d/1qM5Gd7lx2nUfrrln7rFY8U6_yt6BLsQi/view?usp=sharing
+
