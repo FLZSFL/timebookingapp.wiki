@@ -96,3 +96,7 @@ OR
 
 GoogleDrive: https://drive.google.com/file/d/1qM5Gd7lx2nUfrrln7rFY8U6_yt6BLsQi/view?usp=sharing
 
+
+# Documentation, which is uploaded on moodle:
+
+* https://drive.google.com/drive/folders/1JNuqaMCbvf6LZ2l22nkpkAt6zhVZUTzz?usp=sharing
