@@ -1,8 +1,12 @@
 # Time Booking App
 
-Frenk Locmelis
-Marco Dietzig
-Aleksandra Milic
+* Frenk Locmelis
+* Marco Dietzig
+* Aleksandra Milic
+
+# Intro
+
+Frenk introduced the concept and idea of a time booking app directly in the first meeting of our group. We all agreed that it is going to be a though challenge for all of us. The first idea was too large for a project of this size. Therefore, the requirements had to be defined for firstly simple MVP and we defined the structure of the web application from the scratch
 
 # User Stories
 
@@ -48,18 +52,11 @@ Aleksandra Milic
 - Implemented with help of bCryptpasswordEncoder, AuthenticationManagerBuilder
 - CSRF implemented
 
-## Web Design
+# Frontend
 
 We have chosen the Bootstrap Studio, as recommended, for the design of our app. By choosing the theme that suites our app the best, we made sure that app design is consistent – colors, fonts, size of buttons etc. The bootstrap studio also enables responsive design and viewing the app on various device and screen sizes.
 
-That also improves user experience, since unified design, is more user friendly. We have also payed attention to the pain points in user experience, application is simple and clear. The focus of the app is the Dashboard for overview of booked project and the Project View where a user can choose from available projects and book the timeslot with the calendar and date picker. 
-
-
-# Additional Documentation
-
-At the very beginning of the project, we discussed the different options for the html and CSS style implementation. After the presentation of bootstrap in the class, we decided to give it a try. Aleksandra dived deeper in bootstrap studio and already design a big part of the front-end solution of our webpage. In the following paragraphs we will go through different stages of designing and implementing the front-end interface.  
-
-Frenk introduced the concept and idea of a time booking app directly in the first meeting of our group. We all agreed that it is going to be a though challenge for all of us. The first idea was too large for a project of this size. Therefore, the requirements had to be defined for firstly simple MVP and we defined the structure of the web application
+That also improves user experience, since unified design, is more user friendly. We have also payed attention to the pain points in user experience, application is simple and clear. The focus of the app is the Dashboard for overview of booked project and the Project View where a user can choose from available projects and book the timeslot with the calendar and date picker.  
 
 Structure: 
 
@@ -78,5 +75,14 @@ Most of the final product was implemented with bootstrap studio by Aleksandra. B
 To be able to book a timeslot for a project we tried to implement a date picker with Bootstrap. Unfortunately, we could not succeed. That is why, we had to implement it by coding. Soon, we noted that we need a datetime picker instead of a date picker. It was a big task to find a useful datetime picker online which we could use. Finally, we found a useful picker which we could use and the coded was not locked. The datetime picker, we used, is located online on: Tempus Dominus - Bootstrap 4 (getdatepicker.com). On this basis were able to present a useful option for the create and book buttons on the page Project.
 
 
+# Backend
 
+* Database layer - Heroku's postgres
+* Persistence layer - domains, repositories
+* Business logic layer -services
+* Web layer - config, apis
+* client layer - app.js, html (with script inside), css and other ressources 
 
+# Technologies used overview & reasoning
+
+The backend was written in java since this programming language is the only one we know enough to write understandable & working code. The front-end technology consists of css, html and javascript (in some places jquery), since it is the part of our new learning curve (Internet technologies). 
