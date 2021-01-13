@@ -36,3 +36,47 @@ Aleksandra Milic
 
 15. As a superadmin, I don't want that the normal project manager see all projects of the company, but only superadmin, so no political discussions appear
 
+# Architecture
+
+## 3-Tiers
+- Client Tier (Browser)
+- Server (Paas Heroku)
+- Database (Postgres)
+
+## Sensitive data and Security
+
+- Implemented with help of bCryptpasswordEncoder, AuthenticationManagerBuilder
+- CSRF implemented
+
+## Web Design
+
+We have chosen the Bootstrap Studio, as recommended, for the design of our app. By choosing the theme that suites our app the best, we made sure that app design is consistent – colors, fonts, size of buttons etc. The bootstrap studio also enables responsive design and viewing the app on various device and screen sizes.
+
+That also improves user experience, since unified design, is more user friendly. We have also payed attention to the pain points in user experience, application is simple and clear. The focus of the app is the Dashboard for overview of booked project and the Project View where a user can choose from available projects and book the timeslot with the calendar and date picker. 
+
+
+# Additional Documentation
+
+At the very beginning of the project, we discussed the different options for the html and CSS style implementation. After the presentation of bootstrap in the class, we decided to give it a try. Aleksandra dived deeper in bootstrap studio and already design a big part of the front-end solution of our webpage. In the following paragraphs we will go through different stages of designing and implementing the front-end interface.  
+
+Frenk introduced the concept and idea of a time booking app directly in the first meeting of our group. We all agreed that it is going to be a though challenge for all of us. The first idea was too large for a project of this size. Therefore, the requirements had to be defined for firstly simple MVP and we defined the structure of the web application
+
+Structure: 
+
+* Login 
+* Dashboard 
+* Profile 
+* Project 
+* Modal “Create Project” 
+* Modal “Book” 
+* Logout 
+
+Most of the final product was implemented with bootstrap studio by Aleksandra. Bootstrap studio offered many design options, but we missed the possibility to be allowed to directly change/ adapt the default code.  
+
+## Challenge
+
+To be able to book a timeslot for a project we tried to implement a date picker with Bootstrap. Unfortunately, we could not succeed. That is why, we had to implement it by coding. Soon, we noted that we need a datetime picker instead of a date picker. It was a big task to find a useful datetime picker online which we could use. Finally, we found a useful picker which we could use and the coded was not locked. The datetime picker, we used, is located online on: Tempus Dominus - Bootstrap 4 (getdatepicker.com). On this basis were able to present a useful option for the create and book buttons on the page Project.
+
+
+
+
